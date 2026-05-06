@@ -1,0 +1,36 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`should match snapshot 1`] = `
+<div
+  data-testid="div-app"
+>
+  <h1
+    data-testid="first-name-title"
+  >
+     
+    Elias
+     
+  </h1>
+  <h3>
+     
+    Lugo
+     
+  </h3>
+  <p
+    class="mi-clase-favorita"
+  >
+    Clash Royale, Smash Bros, Rocket League, The Last Of Us: Remastered
+  </p>
+  <p>
+    4
+  </p>
+  <h1>
+    No activo
+  </h1>
+  <p
+    style="background-color: blue; border-radius: 10px; padding: 10px; margin-top: 20px;"
+  >
+    {"zipcode":"ABC-123","country":"Canada"}
+  </p>
+</div>
+`;
